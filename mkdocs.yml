@@ -1,0 +1,6 @@
+site_name: Soundcore ANC Earbuds Technical Reference (2026)
+site_description: Engineering documentation comparing bench-tested Liberty 4 NC & R50i NC measurements with manufacturer-listed Soundcore R60i NC (D1202) specifications.
+theme:
+  name: readthedocs
+nav:
+  - Home: index.md
